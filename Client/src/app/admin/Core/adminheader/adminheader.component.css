@@ -1,0 +1,137 @@
+
+/* Sidebar */
+.navbar {
+    width: 220px;
+    min-width: 180px;
+    height: 100vh;
+    background: #232946;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Sidebar/Navbar */
+.navbar {
+    width: 220px;
+    min-width: 180px;
+    background: #222f44;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 12px rgba(44, 62, 80, 0.08);
+}
+
+.navbar ul {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+}
+
+.navbar li {
+    padding: 16px 0;
+    font-size: 18px;
+    text-align: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    border-radius: 8px;
+    margin: 6px 10px;
+}
+
+.navbar li:first-child {
+    background: #2B8EFF;
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.navbar li:focus,
+.navbar li:hover:not(:first-child) {
+    background: #e0e8ff;
+    color: #2B8EFF;
+}
+
+/* Main Content */
+.content {
+    flex: 1;                         /* chiếm hết phần còn lại */
+    min-height: 100vh;
+    background: #f4f6fa;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    height: 64px;
+    background: #2B8EFF;
+    box-shadow: 0 1px 8px rgba(44, 62, 80, 0.04);
+    padding: 0 30px;
+}
+
+.iconbar {
+    font-size: 30px;
+    color: white;
+    margin-right: 24px;
+    cursor: pointer;
+}
+
+.right-content {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    gap: 12px;
+}
+
+.right-content i {
+    font-size: 19px;
+    border-radius: 50%;
+    background: #dbeafe;
+    color: #2B8EFF;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+.wrapper {
+    display: flex;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    background: #232946;
+    color: #fff;
+    height: 100vh;
+    flex-shrink: 0;
+}
+.topbar {
+    flex: 1;
+    height: 64px;
+    background: #2B8EFF;
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    position: fixed;
+    top: 0;
+    left: 220px;
+    right: 0;
+    z-index: 2;
+}
